@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+tests/
+docs/
+.DS_Store
+*.log
+*.coverage
+.idea/
+.vscode/
+tenants.json
